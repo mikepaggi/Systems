@@ -11,8 +11,8 @@ size and a new mark, and adds a Notice component with its own image. Work on a
 copy, from the repository root.
 
 ```sh
-cp -R systems/examples/cards /tmp/cards
-cd systems/examples/updates
+cp -R examples/cards /tmp/cards
+cd examples/updates
 systems -C /tmp/cards components apply card.json notice.json --image assets/mark.svg=mark.svg --image assets/alert.svg=alert.svg --check
 ```
 
@@ -89,7 +89,7 @@ by Screens. After applying, for each project you know of:
 3. Look at the affected screens with `screens -C app.screens export`. Values and
    images that the project sets itself stay as they were.
 
-[Update a library that two projects share](../examples/shared-library/README.md)
+[Update a library that two projects share](https://github.com/mikepaggi/Screens/blob/main/examples/shared-library/README.md)
 goes through this with two sample projects, from the preview to adopting the
 update, and shows one that breaks a project.
 

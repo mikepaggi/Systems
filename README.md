@@ -14,7 +14,7 @@ and `systems components check USAGE.json --contract CANDIDATE`.
 
 [Add and replace components and images](updates.md) with
 `systems components apply`, starting with a `--check` preview. A
-[walkthrough with two Screens projects](../examples/shared-library/README.md)
+[walkthrough with two Screens projects](https://github.com/mikepaggi/Screens/blob/main/examples/shared-library/README.md)
 shows how to review an update and check who it affects.
 
 [Generate consumer types](declarations.md) and verify committed declarations in CI.
@@ -24,7 +24,7 @@ shows how to review an update and check who it affects.
 From the repository root, install the executable or run it through Cargo.
 
 ```sh
-cargo install --path systems/cli
+cargo install --path cli
 # Or, without installing
 cargo run -p systems-cli -- --help
 ```
@@ -34,9 +34,9 @@ The `color.link` alias follows `color.brand` from `#2457ff` in light mode
 to `#ffffff` in dark mode. The gutter stays at 16 pixels.
 
 ```sh
-systems -C systems/examples/acme validate
-systems -C systems/examples/acme tokens list
-systems -C systems/examples/acme tokens list -m theme=dark
+systems -C examples/acme validate
+systems -C examples/acme tokens list
+systems -C examples/acme tokens list -m theme=dark
 ```
 
 To start your own library, create a new folder with the CLI.
@@ -90,8 +90,8 @@ Keep `dist/` for generated files. Builds can replace existing outputs there.
 Try the [version 1 example](examples/acme/systems.build.json) from the repo root.
 
 ```sh
-systems -C systems/examples/acme build --check
-systems -C systems/examples/acme build --target dark --check
+systems -C examples/acme build --check
+systems -C examples/acme build --target dark --check
 ```
 
 The example emits light and dark CSS with `--acme-` variables and a JSON

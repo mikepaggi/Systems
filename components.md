@@ -9,12 +9,10 @@ hover state. There is no second contract file to keep in sync.
 
 ## Inspect a library and export a contract
 
-From a checkout with Rust and Cargo, run the standalone package. A copy of
-the `systems/` folder also works outside the workspace. No Screens installation,
+From a checkout with Rust and Cargo, run the package. No Screens installation,
 app checkout or published package is needed.
 
 ```sh
-cd systems
 cargo run -q --manifest-path cli/Cargo.toml -- -C examples/cards components list
 cargo run -q --manifest-path cli/Cargo.toml -- -C examples/cards components inspect card
 cargo run -q --manifest-path cli/Cargo.toml -- -C examples/cards components contract > candidate.json

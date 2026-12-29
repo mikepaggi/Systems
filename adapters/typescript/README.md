@@ -21,8 +21,8 @@ Copy [check.cjs](check.cjs) into tools or invoke it by path. Set
 To try it from this repository with Node and TypeScript available, run
 
 ```sh
-node systems/adapters/typescript/check.cjs systems/examples/cards/contract.json card systems/examples/implementation/Card.ts
-node --test systems/adapters/typescript/check.test.cjs
+node adapters/typescript/check.cjs examples/cards/contract.json card examples/implementation/Card.ts
+node --test adapters/typescript/check.test.cjs
 ```
 
 The command runs a read-only [TypeScript preview](../../declarations.md)
@@ -60,7 +60,7 @@ fail the application test. With tsc on PATH, run
 
 ```sh
 out=$(mktemp -d)
-tsc --strict --module commonjs --outDir "$out" systems/examples/implementation/behavior.ts
+tsc --strict --module commonjs --outDir "$out" examples/implementation/behavior.ts
 node "$out/behavior.js"
 ```
 

@@ -6,8 +6,8 @@ application. The [shared example](examples/declarations/contract.json) extends
 Try these commands from the repository root with the Systems CLI installed.
 
 ```sh
-systems -C systems/examples/cards generate typescript --check
-cd systems/examples/declarations
+systems -C examples/cards generate typescript --check
+cd examples/declarations
 systems generate typescript --contract contract.json
 systems generate typescript --contract contract.json --verify
 ```

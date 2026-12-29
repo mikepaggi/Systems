@@ -10,10 +10,10 @@ a package and without a Git repository or Screens project.
 [Card](examples/cards/contract.json) supports two sizes. The
 [candidate contract](examples/compatibility/candidate.json) removes
 `compact`. From the repository root, install once with
-`cargo install --path systems/cli`, then run these commands individually.
+`cargo install --path cli`, then run these commands individually.
 
 ```sh
-cd systems/examples/compatibility
+cd examples/compatibility
 systems components diff ../cards candidate.json
 systems components check compact.json --contract candidate.json
 systems components check regular.json --contract candidate.json
